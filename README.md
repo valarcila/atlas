@@ -2,7 +2,7 @@
 
 Programación web I, cliente.
 
-Atlas es una aplicación que permite guardar y organizar información sobre los viajes planificados, incluyendo el destino, las fechas de salida y regreso y el presupuesto. Calcula la cantidad de viajes y la suma de sus presupuestos.
+atlas es una aplicación que permite guardar y organizar información sobre los viajes planificados, incluyendo el destino, las fechas de salida y regreso y el presupuesto. Calcula la cantidad de viajes y la suma de sus presupuestos.
 
 ## Cómo probarlo
 
